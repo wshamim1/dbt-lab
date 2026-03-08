@@ -5,6 +5,7 @@ It now also includes a **PostgreSQL** target for learning adapter differences.
 
 For command explanations, see [DBT_COMMANDS_GUIDE.md](DBT_COMMANDS_GUIDE.md).
 For security best practices, see [SECURITY_GUIDE.md](SECURITY_GUIDE.md).
+For additional adapter examples (Snowflake, BigQuery, etc.), see [ADAPTER_EXAMPLES.md](ADAPTER_EXAMPLES.md).
 
 ## What you will practice
 
