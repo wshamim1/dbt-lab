@@ -4,6 +4,7 @@ This is a beginner-friendly local dbt project using **DuckDB**.
 It now also includes a **PostgreSQL** target for learning adapter differences.
 
 For command explanations, see [DBT_COMMANDS_GUIDE.md](DBT_COMMANDS_GUIDE.md).
+For security best practices, see [SECURITY_GUIDE.md](SECURITY_GUIDE.md).
 
 ## What you will practice
 
