@@ -1,0 +1,16 @@
+dbt_lab_profile:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: ./dbt_lab.duckdb
+      threads: 4
+    postgres:
+      type: postgres
+      host: localhost
+      user: postgres
+      password: postgres
+      port: 5432
+      dbname: dbt_lab
+      schema: public
+      threads: 4

@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,amount,status
+1001,1,2025-02-10,120.50,completed
+1002,2,2025-02-11,85.00,completed
+1003,1,2025-02-13,40.25,refunded
+1004,3,2025-02-14,210.00,completed
+1005,4,2025-02-15,55.75,pending
+1006,2,2025-02-17,99.99,completed
+1007,5,2025-02-18,75.00,completed

@@ -1,0 +1,49 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: Cleaned customer records from seed data.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_name
+        tests:
+          - not_null
+
+  - name: stg_orders
+    description: Cleaned order records from seed data.
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: order_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['completed', 'pending', 'refunded']
+
+  - name: dim_customers
+    description: Customer dimension with order behavior metrics.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: fct_orders
+    description: Order fact table with standardized status and completed amount.
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
